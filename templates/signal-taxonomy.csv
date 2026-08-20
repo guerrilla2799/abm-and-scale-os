@@ -1,0 +1,16 @@
+signal_name,tier,evidence_of,decay_days,points,source,play,owner_role,sla_days,channel
+Relevant executive starts in role,A,A stack and vendor review is coming,120,2,Predictleads / LinkedIn / press,New executive,Account owner + exec sponsor,5,Exec email then rep cadence
+Champion from a customer joins target account,A,A person who already knows our value is inside,90,2,UserGems / Champify,Champion job change,Original AE,3,Personal note
+Competitor contract expiry or public dissatisfaction,A,A live evaluation window,60,2,Review sites / news / rep intel,Competitive displacement,Account owner,5,Cadence + battlecard
+Inbound from a target account,A,Self-declared interest,2,2,Web form / chat,Inbound fast-track,SDR then account owner,0,Call then email
+Public initiative naming our category,A,Budget is forming,180,2,Earnings calls / press,Public initiative,Exec sponsor,10,Exec email
+Funding round Series B or later,B,Permission to spend and pressure to show progress,90,1,Crunchbase / Predictleads,Funding,Account owner,10,Cadence + matched ads
+Hiring surge in target function,B,Capability now matters and approach undecided,60,1,Job boards / Predictleads,Hiring surge,SDR,10,Cadence
+Acquisition or merger,B,Consolidation and system decisions,180,1,News / Crunchbase,Consolidation,Account owner,10,Cadence
+New office market or region,B,Expansion needs,120,1,News / job posts,Expansion,SDR,10,Cadence
+Technology adoption or removal,B,Stack in motion,90,1,BuiltWith / Wappalyzer,Stack change,Account owner,10,Cadence
+Regulatory deadline in their sector,B,A forced project,0,1,Regulator publications,Compliance deadline,Marketing,14,Content + cadence
+Website visit target persona,C,Weak alone,14,0,Web analytics / de-anonymization,Combination rule,Account owner,5,Warm-up touch
+Content download,C,Weak alone,14,0,MAP,Combination rule,Account owner,5,Warm-up touch
+Ad engagement,C,Weak alone,14,0,Ad platform,Combination rule,Account owner,5,Warm-up touch
+Third-party topic intent,C,Weak alone,14,0,Bombora / G2 / 6sense,Combination rule,Account owner,5,Warm-up touch

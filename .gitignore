@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+*.log
+*.bak
+
+# Your live program data. Keep real account lists and client work out of git.
+workspace/**
+!workspace/**/
+!workspace/README.md
+!workspace/**/.gitkeep

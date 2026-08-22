@@ -1,6 +1,7 @@
 ---
 name: data-orchestration
-description: Use when the user says "the data is a mess", "duplicate accounts", "routing", "how do we wire this up", "CRM hygiene", "suppression list", "our tools don't talk", "swap tools", "we're burning enrichment credits". Defines the join keys, the routing logic, the suppression architecture, and the hygiene routine that keeps an ABM program from quietly breaking. Writes workspace/program/stack.md and routing rules.
+description: >-
+  Use when the user says "the data is a mess", "duplicate accounts", "routing", "how do we wire this up", "CRM hygiene", "suppression list", "our tools don't talk", "swap tools", "we're burning enrichment credits". Defines the join keys, the routing logic, the suppression architecture, and the hygiene routine that keeps an ABM program from quietly breaking. Writes workspace/program/stack.md and routing rules.
 ---
 
 # Data & Orchestration
@@ -35,6 +36,8 @@ The minimum set for an ABM program, defined once, populated everywhere:
 | Field | Owner | Values |
 |-------|-------|--------|
 | `account_id` | Ops | The join key. Immutable |
+| `crm_account_id` | Ops | The system-of-record ID. Required before any account is worked, so nothing is built on a list that cannot be reconciled |
+| `source_system`, `source_detail`, `sourced_date`, `sourced_by` | Ops | Provenance. Where this account came from and on what query. Without it you cannot tell a hand-added favour from a scored account, and you cannot re-run the sourcing |
 | `tier` | Marketing, with sales input | T1, T2, T3, or null |
 | `tier_rationale` | Marketing | Free text, one line |
 | `fit_score`, `intent_score`, `composite` | Marketing | Numeric |

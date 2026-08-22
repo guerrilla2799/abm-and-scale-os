@@ -1,6 +1,7 @@
 ---
 name: outbound-cadence
-description: Use when the user says "write the cadence", "build the sequence", "outbound emails", "draft the emails", "sequence for these accounts", "step 1 cadence", "cold outreach for ABM". Builds multi-channel cadences by segment with a call task and a social task behind every email, call talking points written alongside the copy, and a review by the person whose name is on the send. Writes workspace/assets/cadences/.
+description: >-
+  Use when the user says "write the cadence", "build the sequence", "outbound emails", "draft the emails", "sequence for these accounts", "step 1 cadence", "cold outreach for ABM". Builds multi-channel cadences by segment with a call task and a social task behind every email, call talking points written alongside the copy, and a review by the person whose name is on the send. Writes workspace/assets/cadences/.
 ---
 
 # Outbound Cadence

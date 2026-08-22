@@ -1,6 +1,7 @@
 ---
 name: writing-quality
-description: The anti-slop gate. Runs automatically inside every skill that produces copy (outbound-cadence, air-cover-ads, exec-engagement, positioning-narrative, messaging-hierarchy, battlecards, enterprise-deal-support). Also use directly when the user says "does this sound like AI", "de-slop this", "clean up this copy", "make this sound human". Two modes: EDIT (rewrite, default) and DETECT (name the problems without rewriting).
+description: >-
+  The anti-slop gate. Runs automatically inside every skill that produces copy (outbound-cadence, air-cover-ads, exec-engagement, positioning-narrative, messaging-hierarchy, battlecards, enterprise-deal-support). Also use directly when the user says "does this sound like AI", "de-slop this", "clean up this copy", "make this sound human". Two modes: EDIT (rewrite, default) and DETECT (name the problems without rewriting).
 ---
 
 # Writing Quality

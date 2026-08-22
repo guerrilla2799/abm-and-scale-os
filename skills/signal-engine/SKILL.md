@@ -1,6 +1,7 @@
 ---
 name: signal-engine
-description: Use when the user says "buying signals", "intent data", "triggers", "what should we watch for", "signal-based outbound", "how do we know when to reach out", "route signals to plays". Builds the trigger taxonomy, sets decay windows and scores, and writes the signal-to-play routing table that turns a detected event into a specific action with an owner and an SLA. Writes workspace/program/signals.md.
+description: >-
+  Use when the user says "buying signals", "intent data", "triggers", "what should we watch for", "signal-based outbound", "how do we know when to reach out", "route signals to plays". Builds the trigger taxonomy, sets decay windows and scores, and writes the signal-to-play routing table that turns a detected event into a specific action with an owner and an SLA. Writes workspace/program/signals.md.
 ---
 
 # Signal Engine
@@ -50,6 +51,8 @@ Website visits, content downloads, ad engagement, third-party topic intent, revi
 **The combination rule:** two Tier C signals inside 14 days on the same account is worth a Tier B response. One Tier C signal alone is worth logging, not acting on. This rule is what makes third-party intent data useful instead of noisy.
 
 ### 3. Set decay explicitly
+Decay runs on one of two bases, and the taxonomy records which. **Detection-based** decay counts days since the signal was observed, which is right for almost everything. **Deadline-based** decay counts backward from a fixed external date, which is the only correct handling for a regulatory or contractual deadline. A compliance deadline eighteen months out is not urgent today and is extremely urgent at T-90. A detection-based window on that row either expires it the day it is found or never expires it at all, and both are wrong.
+
 Every signal has a shelf life, written down. An executive who started 11 months ago is not a new-executive signal. Decayed signals drop out of the intent score automatically, which is what keeps `account-tiering` honest.
 
 ### 4. Build the routing table

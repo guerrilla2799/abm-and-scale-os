@@ -1,6 +1,7 @@
 ---
 name: air-cover-ads
-description: Use when the user says "ABM ads", "LinkedIn ads for target accounts", "paid air cover", "matched audiences", "thought leader ads", "creative brief for the campaign", "ads for the account list". Builds account-matched paid programs synchronized to the outbound phase, with exclusion audiences as a launch gate and an offer that matches the phase. Writes workspace/assets/ads/.
+description: >-
+  Use when the user says "ABM ads", "LinkedIn ads for target accounts", "paid air cover", "matched audiences", "thought leader ads", "creative brief for the campaign", "ads for the account list". Builds account-matched paid programs synchronized to the outbound phase, with exclusion audiences as a launch gate and an offer that matches the phase. Writes workspace/assets/ads/.
 ---
 
 # Air Cover Ads

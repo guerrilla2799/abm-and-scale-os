@@ -1,6 +1,7 @@
 ---
 name: abm-measurement
-description: Use when the user says "how do we measure this", "ABM metrics", "the scorecard", "attribution", "prove ABM is working", "QBR", "engagement score", "what do we report to the board". Builds the account engagement model, the weekly scorecard, the attribution rule, and the quarterly program review. Writes workspace/measurement/. Replaces lead-level metrics with account-level ones.
+description: >-
+  Use when the user says "how do we measure this", "ABM metrics", "the scorecard", "attribution", "prove ABM is working", "QBR", "engagement score", "what do we report to the board". Builds the account engagement model, the weekly scorecard, the attribution rule, and the quarterly program review. Writes workspace/measurement/. Replaces lead-level metrics with account-level ones.
 ---
 
 # ABM Measurement

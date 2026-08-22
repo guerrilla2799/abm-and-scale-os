@@ -1,6 +1,7 @@
 ---
 name: abm-and-scale-os
-description: The front door and orchestrator. Use when the user says "what should I do next", "program status", "weekly review", "where are we", "run the ABM loop", "abm-and-scale-os", or opens a session with no specific skill in mind. Reads the workspace, reports program state, and routes to the right skill. Runs the weekly operating cadence.
+description: >-
+  The front door and orchestrator. Use when the user says "what should I do next", "program status", "weekly review", "where are we", "run the ABM loop", "abm-and-scale-os", or opens a session with no specific skill in mind. Reads the workspace, reports program state, and routes to the right skill. Runs the weekly operating cadence.
 ---
 
 # ABM & Scale OS

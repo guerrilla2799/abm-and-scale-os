@@ -1,6 +1,7 @@
 ---
 name: positioning-narrative
-description: Use when the user says "positioning", "value proposition", "our messaging is generic", "how do we differentiate", "category", "narrative", "nobody understands what we do". Runs April Dunford's five steps against enterprise buyers, including the do-nothing alternative, and produces a positioning statement plus the enterprise narrative arc. Writes workspace/program/positioning.md. Never reorders or skips the five steps.
+description: >-
+  Use when the user says "positioning", "value proposition", "our messaging is generic", "how do we differentiate", "category", "narrative", "nobody understands what we do". Runs April Dunford's five steps against enterprise buyers, including the do-nothing alternative, and produces a positioning statement plus the enterprise narrative arc. Writes workspace/program/positioning.md. Never reorders or skips the five steps.
 ---
 
 # Positioning & Narrative

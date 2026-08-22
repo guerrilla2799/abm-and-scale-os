@@ -1,6 +1,7 @@
 ---
 name: artifact-eval
-description: Use when a written artifact needs a scored judgment rather than a clean-up, or when the user says "score this", "is this good enough", "evaluate this cadence", "review this messaging doc", "grade this before it goes out". Scores an artifact against a type-specific rubric, returns PASS, REVISE, or FAIL with named weaknesses, then revises and re-scores until it passes. Generation and judgment stay in separate passes.
+description: >-
+  Use when a written artifact needs a scored judgment rather than a clean-up, or when the user says "score this", "is this good enough", "evaluate this cadence", "review this messaging doc", "grade this before it goes out". Scores an artifact against a type-specific rubric, returns PASS, REVISE, or FAIL with named weaknesses, then revises and re-scores until it passes. Generation and judgment stay in separate passes.
 ---
 
 # Artifact Eval

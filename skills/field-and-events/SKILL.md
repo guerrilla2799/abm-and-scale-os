@@ -1,6 +1,7 @@
 ---
 name: field-and-events
-description: Use when the user says "executive dinner", "trade show", "conference", "roadshow", "field marketing", "should we sponsor this event", "event ROI", "webinar for target accounts". Designs the pre, at, and post motion that makes an event produce pipeline, with the target-account math that decides whether to attend at all. Writes workspace/assets/events/.
+description: >-
+  Use when the user says "executive dinner", "trade show", "conference", "roadshow", "field marketing", "should we sponsor this event", "event ROI", "webinar for target accounts". Designs the pre, at, and post motion that makes an event produce pipeline, with the target-account math that decides whether to attend at all. Writes workspace/assets/events/.
 ---
 
 # Field & Events

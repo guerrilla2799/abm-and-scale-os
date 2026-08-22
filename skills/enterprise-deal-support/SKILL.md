@@ -1,6 +1,7 @@
 ---
 name: enterprise-deal-support
-description: Use when the user says "mutual action plan", "MAP", "security review", "procurement", "RFP", "the deal is stalled in legal", "business case", "help sales close this", "late stage support". The marketing motion after an opportunity exists: business case materials, the mutual action plan, and the security, procurement, and RFP work that decides enterprise deals. Writes into the account plan.
+description: >-
+  Use when the user says "mutual action plan", "MAP", "security review", "procurement", "RFP", "the deal is stalled in legal", "business case", "help sales close this", "late stage support". The marketing motion after an opportunity exists: business case materials, the mutual action plan, and the security, procurement, and RFP work that decides enterprise deals. Writes into the account plan.
 ---
 
 # Enterprise Deal Support

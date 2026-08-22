@@ -1,6 +1,7 @@
 ---
 name: abm-program-setup
-description: Run this first, before any other ABM & Scale OS skill. Use when the user says "start an ABM program", "set up ABM", "new ABM engagement", "build the program charter", "we want to do account-based marketing". Interviews the user on objective, motion, segment, budget, team, and constraints, checks whether the company is ready for ABM at all, and writes workspace/program/charter.md plus stack.md. Every other skill reads these files.
+description: >-
+  Run this first, before any other ABM & Scale OS skill. Use when the user says "start an ABM program", "set up ABM", "new ABM engagement", "build the program charter", "we want to do account-based marketing". Interviews the user on objective, motion, segment, budget, team, and constraints, checks whether the company is ready for ABM at all, and writes workspace/program/charter.md plus stack.md. Every other skill reads these files.
 ---
 
 # ABM Program Setup

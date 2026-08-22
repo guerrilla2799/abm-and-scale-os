@@ -1,6 +1,7 @@
 ---
 name: sales-alignment
-description: Use when the user says "sales alignment", "handoff", "SLA", "sales says the leads are bad", "joint account planning", "enablement", "reps aren't using it", "marketing and sales aren't aligned". Writes the four definitions a program needs before launch, builds the joint account plan, and designs the enablement that makes reps actually run the plays. Writes workspace/program/sla.md and account plans.
+description: >-
+  Use when the user says "sales alignment", "handoff", "SLA", "sales says the leads are bad", "joint account planning", "enablement", "reps aren't using it", "marketing and sales aren't aligned". Writes the four definitions a program needs before launch, builds the joint account plan, and designs the enablement that makes reps actually run the plays. Writes workspace/program/sla.md and account plans.
 ---
 
 # Sales Alignment

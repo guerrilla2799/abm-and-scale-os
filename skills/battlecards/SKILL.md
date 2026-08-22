@@ -1,6 +1,7 @@
 ---
 name: battlecards
-description: Use when the user says "battlecard", "competitive", "how do we beat [competitor]", "objection handling", "we keep losing to X", "win themes", "competitive positioning". Builds one card per competitive alternative including the status quo and the internal build, with trap-setting questions, honest weaknesses, and objection responses. Writes workspace/program/battlecards/.
+description: >-
+  Use when the user says "battlecard", "competitive", "how do we beat [competitor]", "objection handling", "we keep losing to X", "win themes", "competitive positioning". Builds one card per competitive alternative including the status quo and the internal build, with trap-setting questions, honest weaknesses, and objection responses. Writes workspace/program/battlecards/.
 ---
 
 # Battlecards

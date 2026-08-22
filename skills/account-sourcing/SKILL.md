@@ -1,6 +1,7 @@
 ---
 name: account-sourcing
-description: Use after icp-definition, or when the user says "build the target account list", "source accounts", "how big is our TAM", "find companies that match our ICP", "clean up this list". Sizes the addressable market, sources the account universe from the available data layer, dedupes, suppresses, and enriches enough to score. Writes workspace/accounts/target-accounts.csv. Enforces credit pre-flight before any bulk enrichment.
+description: >-
+  Use after icp-definition, or when the user says "build the target account list", "source accounts", "how big is our TAM", "find companies that match our ICP", "clean up this list". Sizes the addressable market, sources the account universe from the available data layer, dedupes, suppresses, and enriches enough to score. Writes workspace/accounts/target-accounts.csv. Enforces credit pre-flight before any bulk enrichment.
 ---
 
 # Account Sourcing

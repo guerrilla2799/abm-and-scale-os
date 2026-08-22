@@ -1,6 +1,7 @@
 ---
 name: messaging-hierarchy
-description: Use after positioning-narrative, or when the user says "messaging", "what do we lead with", "message house", "per-persona messaging", "our emails aren't landing", "value props by segment". Builds the ordered messaging ladder per persona and per segment, then forces a frontline seller review that changes it. Writes workspace/program/messaging.md. The order is the deliverable.
+description: >-
+  Use after positioning-narrative, or when the user says "messaging", "what do we lead with", "message house", "per-persona messaging", "our emails aren't landing", "value props by segment". Builds the ordered messaging ladder per persona and per segment, then forces a frontline seller review that changes it. Writes workspace/program/messaging.md. The order is the deliverable.
 ---
 
 # Messaging Hierarchy

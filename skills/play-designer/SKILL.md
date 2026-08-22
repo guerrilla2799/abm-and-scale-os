@@ -1,6 +1,7 @@
 ---
 name: play-designer
-description: Use when the user says "build a play", "what campaign should we run", "design the motion", "1:1 1:few 1:many", "orchestrate the channels", "we need a campaign for these accounts". Turns a signal, segment, or objective into a full play brief with entry criteria, channel sequence, owners, budget cap, success threshold, and a kill rule set before launch. Writes workspace/plays/<play>.md.
+description: >-
+  Use when the user says "build a play", "what campaign should we run", "design the motion", "1:1 1:few 1:many", "orchestrate the channels", "we need a campaign for these accounts". Turns a signal, segment, or objective into a full play brief with entry criteria, channel sequence, owners, budget cap, success threshold, and a kill rule set before launch. Writes workspace/plays/<play>.md.
 ---
 
 # Play Designer

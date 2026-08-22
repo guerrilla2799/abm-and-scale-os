@@ -17,7 +17,18 @@ cd abm-and-scale-os
 claude
 ```
 
-Claude Code picks up `skills/` from the working directory. Your program data accumulates in `workspace/`, which is gitignored by default.
+Claude Code discovers project skills at `.claude/skills/`, not at a bare top-level `skills/`. This repo ships a committed symlink at `.claude/skills` pointing to `../skills`, so a fresh clone works with no setup and the skills stay browsable on GitHub where you expect them.
+
+Confirm it loaded by asking for a skill by name in a new session. If nothing fires, your checkout did not materialize the symlink. Windows clones without symlink support write it as a plain text file. Copy instead:
+
+```bash
+rm -f .claude/skills
+cp -R skills .claude/skills
+```
+
+That makes a second copy, so re-run it after a `git pull`.
+
+Your program data accumulates in `workspace/`, which is gitignored by default.
 
 ## Option 2 – install the skills globally
 

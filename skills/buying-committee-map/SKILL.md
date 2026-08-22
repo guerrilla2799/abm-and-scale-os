@@ -1,6 +1,7 @@
 ---
 name: buying-committee-map
-description: Use after account-tiering, or when the user says "map the buying committee", "who are the stakeholders", "we keep getting single-threaded", "who else should we be talking to", "multi-thread this account". Defines the roles that decide and block, sets per-account contact targets by tier, names gatekeepers, and produces a per-account thread plan. Writes workspace/program/buying-committee.md.
+description: >-
+  Use after account-tiering, or when the user says "map the buying committee", "who are the stakeholders", "we keep getting single-threaded", "who else should we be talking to", "multi-thread this account". Defines the roles that decide and block, sets per-account contact targets by tier, names gatekeepers, and produces a per-account thread plan. Writes workspace/program/buying-committee.md.
 ---
 
 # Buying Committee Map

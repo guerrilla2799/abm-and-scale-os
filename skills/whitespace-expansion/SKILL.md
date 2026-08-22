@@ -1,6 +1,7 @@
 ---
 name: whitespace-expansion
-description: Use when the user says "expansion", "land and expand", "cross-sell", "upsell", "white space", "sell into the installed base", "new business unit", "we should sell more to existing customers". Builds the installed-base motion: segmenting customers by product and business-unit state, finding untouched stakeholders, and running expansion outreach without tripping the existing champion. Writes workspace/program/whitespace.md.
+description: >-
+  Use when the user says "expansion", "land and expand", "cross-sell", "upsell", "white space", "sell into the installed base", "new business unit", "we should sell more to existing customers". Builds the installed-base motion: segmenting customers by product and business-unit state, finding untouched stakeholders, and running expansion outreach without tripping the existing champion. Writes workspace/program/whitespace.md.
 ---
 
 # Whitespace Expansion

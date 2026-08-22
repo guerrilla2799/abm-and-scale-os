@@ -1,6 +1,7 @@
 ---
 name: account-tiering
-description: Use after account-sourcing, or when the user says "tier the accounts", "score the list", "which accounts are Tier 1", "T1 T2 T3", "prioritize the target list", "everything is a tier 1". Scores Fit and Intent separately, computes a composite, calibrates thresholds to the list's real distribution, and assigns tiers sized to actual team capacity. Writes tiers and scores back to workspace/accounts/target-accounts.csv.
+description: >-
+  Use after account-sourcing, or when the user says "tier the accounts", "score the list", "which accounts are Tier 1", "T1 T2 T3", "prioritize the target list", "everything is a tier 1". Scores Fit and Intent separately, computes a composite, calibrates thresholds to the list's real distribution, and assigns tiers sized to actual team capacity. Writes tiers and scores back to workspace/accounts/target-accounts.csv.
 ---
 
 # Account Tiering

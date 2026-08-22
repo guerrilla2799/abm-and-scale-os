@@ -1,6 +1,7 @@
 ---
 name: exec-engagement
-description: Use when the user says "executive sponsor", "exec engagement", "C-level outreach", "get to the economic buyer", "executive briefing", "EBR", "board-level relationship", "our CEO should reach out". Builds the executive-to-executive motion for T1 accounts: sponsor pairing, briefing programs, and the business reviews that keep strategic accounts. Writes workspace/program/exec-sponsors.md.
+description: >-
+  Use when the user says "executive sponsor", "exec engagement", "C-level outreach", "get to the economic buyer", "executive briefing", "EBR", "board-level relationship", "our CEO should reach out". Builds the executive-to-executive motion for T1 accounts: sponsor pairing, briefing programs, and the business reviews that keep strategic accounts. Writes workspace/program/exec-sponsors.md.
 ---
 
 # Executive Engagement

@@ -1,7 +1,7 @@
 ---
 name: account-research
 description: >-
-  Use for Tier 1 accounts, or when the user says "research this account", "build a dossier", "brief me before this call", "what's going on at [company]", "run research across the list". Produces an account dossier with a point of view and a recommended opening, and provides a validated research prompt for running it at scale. Writes workspace/accounts/dossiers/<account>.md. Enforces the 5 / 25 / full validation loop on any bulk run.
+  Use for Tier 1 accounts, or when the user says "research this account", "build a dossier", "brief me before this call", "what's going on at [company]", "run research across the list". Produces an account dossier with a point of view and a recommended opening, and provides a validated research prompt for running it at scale. Writes workspace/accounts/dossiers/<account>.md. Enforces the 5 / 25 / full validation loop on any bulk run. Goes deep on named accounts. To build or rank the list, use `account-sourcing` then `account-tiering`.
 ---
 
 # Account Research

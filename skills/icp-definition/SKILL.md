@@ -1,7 +1,7 @@
 ---
 name: icp-definition
 description: >-
-  Use after abm-program-setup, or when the user says "define the ICP", "who should we target", "build the ideal customer profile", "our targeting is too broad", "score these accounts". Builds a three-dimensional ICP (firmographic, trigger, behavioral) with a 10-point scoring rubric a rep can apply unaided, plus explicit anti-ICP. Writes workspace/program/icp.md.
+  Use after abm-program-setup, or when the user says "define the ICP", "who should we target", "build the ideal customer profile", "our targeting is too broad", . Builds a three-dimensional ICP (firmographic, trigger, behavioral) with a 10-point scoring rubric a rep can apply unaided, plus explicit anti-ICP. Writes workspace/program/icp.md. Defines the criteria only, and pulls no companies. To source the list against them use `account-sourcing`, and to rank a list you already have use `account-tiering`.
 ---
 
 # ICP Definition

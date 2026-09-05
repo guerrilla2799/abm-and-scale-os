@@ -1,7 +1,7 @@
 ---
 name: account-tiering
 description: >-
-  Use after account-sourcing, or when the user says "tier the accounts", "score the list", "which accounts are Tier 1", "T1 T2 T3", "prioritize the target list", "everything is a tier 1". Scores Fit and Intent separately, computes a composite, calibrates thresholds to the list's real distribution, and assigns tiers sized to actual team capacity. Writes tiers and scores back to workspace/accounts/target-accounts.csv.
+  Use after account-sourcing, or when the user says "tier the accounts", "score the list", "which accounts are Tier 1", "T1 T2 T3", "prioritize the target list", "everything is a tier 1". Scores Fit and Intent separately, computes a composite, calibrates thresholds to the list's real distribution, and assigns tiers sized to actual team capacity. Writes tiers and scores back to workspace/accounts/target-accounts.csv. Ranks a list that already exists. To set the criteria use `icp-definition`, and to build the list use `account-sourcing`. Both run first.
 ---
 
 # Account Tiering

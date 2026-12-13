@@ -62,7 +62,7 @@ Ask all of this at once, then wait. Do not drip questions.
 - Anything that failed before and why
 
 ### 3. Set the sprint
-Ninety days, one primary objective, three gates. Fill in the sprint table with dates. Nothing gets planned past sprint one.
+Fill in the sprint table (ninety days, one primary objective, three gates) with the dates the user gave. If the user gave only a final deadline, propose start, gate, and end dates, mark each one DRAFT in the charter, and list them under open questions for the user to confirm. Never write a proposed date as if it were decided. Nothing gets planned past sprint one.
 
 ### 4. Write the files
 - `workspace/program/charter.md` from `templates/program-charter-template.md`
@@ -80,6 +80,7 @@ List every answer the user could not give, with who owns getting it and by when.
 - **Say no when the readiness check fails.** Recommending ABM to a company that cannot run it is how a program burns a quarter and the marketer's credibility
 - **Budget caps are written before plays exist.** It is the only time they can be set unemotionally
 - **Never invent the numbers.** ACV, cycle length, and budget come from the user or are marked unknown
+- **Dates come from the user.** A proposed sprint date stays marked DRAFT until the user confirms it
 - **Both motions means two programs.** Acquisition and expansion have different lists, different messaging, and different metrics. Do not let them share a charter
 
 ## Related skills

@@ -18,6 +18,18 @@ Write the sequence that goes into the sequencer: segment-specific, multi-channel
 - Reads: `workspace/program/messaging.md` (the ladder and the do-not-say list), `workspace/program/positioning.md`, `workspace/program/buying-committee.md`, `workspace/plays/<play>.md`, `workspace/accounts/dossiers/` for T1
 - Needs from user: which segment and which step, the sender (the actual person), the merge fields available in the sequencer, the assets that exist, and the CTA that has been agreed
 
+### If a required input is missing
+Stop before writing anything if one of these is missing, and name the skill that produces it:
+
+| Missing | Run first |
+|---------|-----------|
+| `workspace/program/messaging.md` | `messaging-hierarchy` |
+| `workspace/program/positioning.md` | `positioning-narrative` |
+| `workspace/program/buying-committee.md` | `buying-committee-map` |
+| `workspace/plays/<play>.md` | `play-designer` |
+
+If T1 accounts in the play have no dossier in `workspace/accounts/dossiers/`, name those accounts and point to `account-research`. Write the steps that need no account-level detail, and mark each T1 personalization slot as blocked on research instead of filling it.
+
 ## Workflow
 
 ### 1. Confirm the segment and the step before writing a word

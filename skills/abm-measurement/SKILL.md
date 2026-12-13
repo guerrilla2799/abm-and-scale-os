@@ -87,8 +87,10 @@ Structure that works with executives:
 
 Section 6 is not optional. It is what separates a program review from a marketing presentation.
 
+Write the outline to `workspace/measurement/qbr-<YYYY>-Q<n>.md`, one file per quarter.
+
 ## Output
-- Writes: `workspace/measurement/engagement-model.md`, `workspace/measurement/scorecard-<date>.md`, `workspace/measurement/attribution-rule.md`, and the QBR deck outline
+- Writes: `workspace/measurement/engagement-model.md`, `workspace/measurement/scorecard-<date>.md`, `workspace/measurement/attribution-rule.md`, and `workspace/measurement/qbr-<YYYY>-Q<n>.md` (the quarterly review outline from step 8)
 - Prints: the weekly scorecard, the play scorecard with kill recommendations, and the coverage holes by name
 
 ## Rules & quality bar

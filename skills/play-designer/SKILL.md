@@ -18,6 +18,19 @@ A play is a repeatable, multi-channel motion with a defined trigger, a defined a
 - Reads: `workspace/program/charter.md`, `workspace/accounts/target-accounts.csv`, `workspace/program/messaging.md`, `workspace/program/signals.md`, `docs/plays-library.md`
 - Needs from user: which objective the play serves, who can own it, and the budget available
 
+### If a required input is missing
+Stop before writing anything. Name the missing file and the skill that produces it:
+
+| Missing | Run first |
+|---------|-----------|
+| `workspace/program/charter.md` | `abm-program-setup` |
+| `workspace/accounts/target-accounts.csv` | `account-sourcing`, then `account-tiering` |
+| `tier` column empty in `target-accounts.csv` | `account-tiering` |
+| `workspace/program/messaging.md` | `messaging-hierarchy` |
+| `workspace/program/signals.md` | `signal-engine` |
+
+Do not write `workspace/plays/<play-name>.md` until none of these inputs is missing.
+
 ## Workflow
 
 ### 1. Choose the play model first

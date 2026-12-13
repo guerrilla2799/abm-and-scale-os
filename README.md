@@ -6,7 +6,7 @@
 
 Run a real ABM program from the command line: size the market, define and score the ICP, source and tier the account list, map the buying committee, wire the signal engine, build the plays, write the cadences and the air cover, align sales, and measure the whole thing against pipeline instead of impressions.
 
-No app to host. No account. No database. Twenty-three skills plus plain text in a `workspace/` folder on your machine.
+There's nothing to host and no account to create. It's twenty-three skills plus plain text in a `workspace/` folder on your machine.
 
 ---
 
@@ -14,13 +14,13 @@ No app to host. No account. No database. Twenty-three skills plus plain text in 
 
 Most ABM content is either vendor marketing for a platform you have not bought, or a conference talk about "1:1, 1:few, 1:many" that stops before anyone has to build anything. The operating detail is where programs die: how the tier thresholds get calibrated, who is allowed to be contacted at an account and who is a gatekeeper, which signal fires which play, what marketing owns versus what sales owns after the handoff, and what number you put on the board at the QBR.
 
-ABM & Scale OS is that operating detail, written down as executable skills. It comes out of running enterprise ABM programs inside B2B companies, not out of a platform's best-practice PDF.
+ABM & Scale OS is that operating detail, written down as executable skills. It comes out of running enterprise ABM programs inside B2B companies.
 
-Three beliefs are baked into every skill:
+Three beliefs shape the whole toolkit:
 
-- **Account selection is the program.** A badly chosen list cannot be rescued by good creative. More of the work belongs at the front of the funnel than most teams put there.
-- **Multi-threading is the mechanic that moves enterprise deals.** Single-threaded accounts stall. Every play in here is designed to add stakeholders, not just touches.
-- **Air cover without outbound is advertising.** Ads, events, and content earn their keep when they are synchronized to a named account list that a human is also working.
+- Account selection is the program. Good creative can't rescue a badly chosen list.
+- Multi-threading is how enterprise deals close. Single-threaded accounts stall. Every play in here is designed to add stakeholders at the account.
+- Air cover without outbound is advertising. Ads, events, and content earn their keep when they are synchronized to a named account list that a human is also working.
 
 ---
 
@@ -71,20 +71,20 @@ Full stage-by-stage map: [docs/lifecycle.md](docs/lifecycle.md).
 
 ## Quickstart
 
-1. **Install** the skills (see [INSTALL.md](INSTALL.md)). Copy the `skills/` folders into your Claude Code skills directory, or clone and point Claude Code at them.
+1. **Install** the skills (see [INSTALL.md](INSTALL.md)). The quickest setup is to clone the repo and run `claude` inside it. INSTALL.md also covers a global install, which needs `docs/` and `templates/` copied into each program folder.
 2. **Set up the program.** Run `abm-program-setup`. It interviews you on objective, motion, budget, and constraints, then writes `workspace/program/`.
 3. **Build the list.** Run `icp-definition`, then `account-sourcing`, then `account-tiering`. You end with a scored, tiered, suppressed target account list in `workspace/accounts/target-accounts.csv`.
-4. **Start the loop.** Run `abm-and-scale-os`. It reads the program state and tells you the next move, whether that is research on a Tier 1 account, a play that needs building, or a cadence that has gone cold.
+4. **Start the loop.** Run `abm-and-scale-os`. It reads the program state and tells you what to do next, whether that is research on a Tier 1 account, a play that needs building, or a cadence that has gone cold.
 
 ---
 
-## The principles baked into every skill
+## Principles
 
-- **No invented numbers.** Nothing fabricates a stat, a customer, a case study result, or an intent score. If a number is not in your source material, the skill asks for it or marks it unknown.
-- **Human in the loop.** Nothing sends, publishes, or launches. Skills draft, score, and recommend. You approve.
-- **Tier discipline.** Tier 1 effort is expensive and finite. Every skill enforces the difference between what a T1 account gets and what a T3 account gets.
-- **Sales is a co-author, not a recipient.** Account plans, messaging, and handoff rules are built with the reps who will run them, and every skill says where that review happens.
-- **Local and private.** Your account lists, dossiers, and program docs live in `workspace/` on your machine. `.gitignore` keeps them out of git by default.
+- No invented numbers. The skills are told never to make up a stat, a customer, a case study result, or an intent score. If a number isn't in your source material, the skill asks for it or marks it unknown. The benchmark ranges in the docs come from programs I've run, and [About the numbers](docs/metrics.md#about-the-numbers) explains when to replace them with your own baseline.
+- Human in the loop. Skills draft, score, and recommend, and nothing sends, publishes, or launches until you do.
+- Tier discipline. Tier 1 effort is expensive and finite, so `account-tiering` caps T1 at what your sellers can cover and `play-designer` gives each tier its own motion, from 1:1 for T1 down to programmatic 1:many for T3.
+- Sales co-authors the plan, because account plans, messaging, and handoff rules only hold up when the reps who'll run them helped write them.
+- Keep your workspace out of git. Account lists, dossiers, and program docs are saved in `workspace/` on your machine. In a clone of this repo, `.gitignore` already excludes it. With a global install, add `workspace/` to the `.gitignore` of any git project where you run the skills. Claude Code still sends the files it reads to the model, as it does with any file in a session.
 
 ---
 
@@ -106,9 +106,13 @@ Full detail, including the "you have no budget" path for every layer: [docs/stac
 
 ---
 
+## Who built this
+
+I'm Brandon Redlinger. I've run ABM since 2016, first as Head of Growth on Engagio's early GTM team, then as Head of Demand Generation at Demandbase after it acquired Engagio, where I led demand gen and ABM. Now I'm a fractional VP of Marketing for B2B companies. These skills write down the programs I've run, with the client details taken out. I publish what I learn running GTM with AI at [Stack & Scale](https://stackandscale.ai/), and you can find me on [LinkedIn](https://www.linkedin.com/in/brandonredlinger/).
+
 ## Contributing
 
-Issues and PRs welcome. Good first contributions: a new play in `docs/plays-library.md`, a vertical-specific ICP rubric, an adapter for a tool not in the stack table, or a new `artifact-eval` spec. House rules: no invented numbers, human in the loop, and every recommendation has to survive the question "does this move pipeline?"
+Issues and PRs welcome. Good first contributions: a new play in `docs/plays-library.md`, a vertical-specific ICP rubric, an adapter for a tool not in the stack table, or a new `artifact-eval` spec. House rules: no invented numbers, human in the loop, and every recommendation has to survive the question "does this increase pipeline?"
 
 ## License
 

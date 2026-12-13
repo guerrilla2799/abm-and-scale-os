@@ -4,6 +4,14 @@ What to measure in an ABM program, what to stop measuring, and the benchmarks to
 
 ---
 
+## About the numbers
+
+Performance ranges, such as reply rates, click-through rates, conversion rates, and event attendance, are practitioner ranges from ABM programs the author, Brandon Redlinger, ran between 2016 and 2026. They are not external research. Use them to diagnose a program in its first weeks, then replace them with your own baseline once you have 30 to 60 days of data.
+
+Operating thresholds work differently. The 10% research spot check, the 70% field fill floor, the 60% audience match floor, and the 10% ownership-error stop rule don't change with your baseline. If your data misses one, stop and fix the data before you use it.
+
+---
+
 ## The account engagement score
 
 The core metric. A weighted composite that moves when the right people at an account do the right things. Points accrue on a rolling 90-day window and decay out of it.
@@ -40,8 +48,8 @@ Tune the weights to your motion, but tune them **once, in writing, with sales in
 ## Program-level metrics
 
 ### Coverage
-- **Account coverage:** share of the target list with at least one engaged stakeholder. Target: 60%+ of T1 by end of a 90-day sprint.
-- **Thread depth:** average engaged stakeholders per engaged account. Target: 3+ for T1, 2+ for T2.
+- **Account coverage:** share of the target list with at least one engaged stakeholder. Healthy: 60%+ of T1 by end of a 90-day sprint.
+- **Thread depth:** average engaged stakeholders per engaged account. Healthy: 3+ for T1, 2+ for T2.
 - **Role coverage:** share of T1 accounts with an identified and engaged economic buyer. This is the number that predicts close rate.
 
 ### Progression
@@ -65,7 +73,7 @@ Tune the weights to your motion, but tune them **once, in writing, with sales in
 
 ## Channel benchmarks
 
-Use these to diagnose, not to set targets. Everything varies by segment, geography, and category maturity.
+Use these ranges to diagnose a program. Results vary by segment, geography, and category maturity, so set targets from your own baseline. [About the numbers](metrics.md#about-the-numbers) explains where the ranges come from.
 
 ### Outbound, enterprise, named account list
 
@@ -133,7 +141,7 @@ Write N down. Report the three numbers separately, always, including the quarter
 
 ## The scorecard
 
-One page, weekly, same shape every week:
+One page, weekly, same shape every week. The numbers in this example are illustrative:
 
 ```
 TARGET LIST      T1: 42   T2: 180   T3: 1,240

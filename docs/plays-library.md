@@ -2,6 +2,8 @@
 
 Fourteen plays that cover most of what an enterprise ABM program actually runs. Each one has a trigger, a tier, an audience, a motion, a success threshold, and a kill rule. `play-designer` turns any of these into a full brief in your workspace.
 
+The "good" figures in each play are practitioner ranges from real programs. [About the numbers](metrics.md#about-the-numbers) says where they come from and when to replace them with your own baseline.
+
 Read the shape once and the rest are variations:
 
 > **Play name** · Tier · Trigger that fires it · What happens · What good looks like · When you stop

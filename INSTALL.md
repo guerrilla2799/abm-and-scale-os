@@ -39,22 +39,27 @@ git clone https://github.com/guerrilla2799/abm-and-scale-os.git
 cp -R abm-and-scale-os/skills/* ~/.claude/skills/
 ```
 
-Then create a workspace wherever you want to run a program:
+The skills read `docs/` and `templates/` and write to `workspace/`, all inside the folder you run `claude` from. Give each program folder all three:
 
 ```bash
-mkdir -p ~/abm-program && cp -R abm-and-scale-os/workspace/* ~/abm-program/
-cp -R abm-and-scale-os/templates ~/abm-program/templates
+mkdir -p ~/abm-program
+cp -R abm-and-scale-os/workspace abm-and-scale-os/docs abm-and-scale-os/templates ~/abm-program/
 ```
 
-Point the skills at it by telling Claude Code your workspace path the first time you run `abm-program-setup`.
+Run `claude` from `~/abm-program`. If that folder is a git repo, add `workspace/` to its `.gitignore` before your first commit.
 
 ## Option 3 – install for one client or one program
 
 If you run programs for more than one company, keep one workspace per program and do not share it. Account lists, dossiers, and pricing detail from one client should never end up in another client's context.
 
+Install the skills globally first (Option 2). Then, from the folder that holds your clone, create one folder per program:
+
 ```bash
-mkdir -p ~/programs/acme && cp -R abm-and-scale-os/workspace/* ~/programs/acme/
+mkdir -p ~/programs/acme
+cp -R abm-and-scale-os/workspace abm-and-scale-os/docs abm-and-scale-os/templates ~/programs/acme/
 ```
+
+Run `claude` from `~/programs/acme` when you work on that program.
 
 ## First run
 
@@ -72,12 +77,13 @@ Suggested order for a cold start:
 4. `account-tiering`
 5. `buying-committee-map`
 6. `positioning-narrative` and `messaging-hierarchy`
-7. `play-designer`
-8. `abm-and-scale-os` from then on
+7. `signal-engine`
+8. `play-designer`
+9. `abm-and-scale-os` from then on
 
 ## Keeping program data private
 
-`workspace/` is gitignored. If you fork this repo and push it, verify before your first push:
+In a clone of this repo, `workspace/` is gitignored. If you fork this repo and push it, verify before your first push:
 
 ```bash
 git status --porcelain | grep workspace
@@ -90,6 +96,7 @@ Nothing should come back except `workspace/README.md` and `.gitkeep` files.
 ```bash
 git pull
 cp -R skills/* ~/.claude/skills/   # only if you installed globally
+cp -R docs templates ~/abm-program/   # repeat for each program folder
 ```
 
 Skills are stateless. Updating them never touches your workspace.

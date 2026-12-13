@@ -101,6 +101,7 @@ That last comparison is the one that ends bad sponsorship habits.
 - **Tiered follow-up.** Never a single templated blast to everyone scanned
 - **Same-day capture**
 - **Report at 30, 60, and 90 days**, and do not present the 30-day number as final
+- **The benchmark ranges here are practitioner ranges**, not research. See "About the numbers" in `docs/metrics.md`, and calibrate to the user's own event history when it exists
 
 ## Related skills
 - Reads: `account-tiering`, `account-research`

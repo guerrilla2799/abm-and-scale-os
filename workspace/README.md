@@ -1,6 +1,6 @@
 # Workspace
 
-Everything the skills read and write lives here. Plain text, on your machine, gitignored by default.
+Everything the skills read and write lives here, as plain text on your machine. In a clone of this repo, it's gitignored by default.
 
 ```
 workspace/
@@ -43,7 +43,7 @@ workspace/
 
 **One workspace per program.** If you run programs for more than one company, keep them separate. Account lists, pricing detail, and dossiers from one client must never end up in another client's context.
 
-**It stays out of git.** `.gitignore` excludes everything here except this README and the `.gitkeep` files. Before pushing a fork, check:
+**Keep it out of git.** In a clone of this repo, `.gitignore` excludes everything here except this README and the `.gitkeep` files. A copied workspace isn't covered, so add `workspace/` to the `.gitignore` of any git project you copy it into. Before pushing a fork, check:
 
 ```bash
 git status --porcelain | grep workspace
@@ -55,9 +55,11 @@ git status --porcelain | grep workspace
 
 ## Starting fresh
 
+This needs the skills installed globally (Option 2 in `INSTALL.md`). Copy from a fresh clone, so no other program's files come along:
+
 ```bash
-cp -R workspace/ ~/programs/<client>/
-cp -R templates/ ~/programs/<client>/templates/
+mkdir -p ~/programs/<client>
+cp -R workspace docs templates ~/programs/<client>/
 ```
 
-Then run `abm-program-setup` and point it at the new path.
+Then run `claude` from `~/programs/<client>` and start with `abm-program-setup`. If that folder is a git repo, add `workspace/` to its `.gitignore` first.

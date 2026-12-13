@@ -30,6 +30,7 @@ Check what exists and what does not:
 | `accounts/target-accounts.csv` | Route to `account-sourcing` |
 | `tier` column populated | Route to `account-tiering` |
 | `program/messaging.md` | Route to `messaging-hierarchy` before any copy work |
+| `program/signals.md` | Route to `signal-engine` before `play-designer`, which reads `signals.md` |
 | `program/sla.md` | Route to `sales-alignment`. Warn that launching without it is the top cause of program friction |
 | `plays/` empty | Route to `play-designer` |
 
